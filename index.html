@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const books = [ { title: "Magic Tree", pages: 120 }, { title: "Math Fun", pages: 80 }, { title: "Dino World", pages: 160 }, { title: "Space Kids", pages: 90 } ];
+        function filtering(){
+            const get = books.filter(function(response){
+               return response.pages === 120;
+            });
+            alert(get)
+        }
+    </script>
+</body>
+</html>
